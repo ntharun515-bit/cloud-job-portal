@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job List</title>
+</head>
+<body>
+    <h2>Available Jobs</h2>
+
+    {% for job in jobs %}
+        <h3>{{ job.title }}</h3>
+        <p>{{ job.company }} - {{ job.location }}</p>
+        <hr>
+    {% empty %}
+        <p>No jobs available</p>
+    {% endfor %}
+
+</body>
+</html>
